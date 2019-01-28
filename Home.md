@@ -7,7 +7,7 @@ Date constraints: ISO form + qualifier
 
 ### Are authors separated?
 
-### Country of origin should have an instance of the following classes:
+### Country of origin ([P495](https://www.wikidata.org/wiki/Property:P495)) should have an instance of the following classes:
 * country
 * state
 * cultural region
@@ -19,3 +19,7 @@ Date constraints: ISO form + qualifier
 
 a - b
 where a <= b
+
+# Useful links
+
+* Metadata Assessment Zotero group: https://www.zotero.org/groups/488224/metadata_assessment
