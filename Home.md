@@ -1,11 +1,13 @@
-# Research questions
+# Quality of bibliographic data in Wikidata
 
-## How are dates recorded?
+## Research questions
+
+### How are dates recorded?
 Date constraints: ISO form + qualifier
 
-## Are authors separated?
+### Are authors separated?
 
-## Country of origin should have an instance of the following classes:
+### Country of origin should have an instance of the following classes:
 * country
 * state
 * cultural region
@@ -13,4 +15,7 @@ Date constraints: ISO form + qualifier
 * continent
 * fictional country
 
-## Page numbers
+### Page numbers
+
+a - b
+where a <= b
