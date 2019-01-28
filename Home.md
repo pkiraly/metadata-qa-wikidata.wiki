@@ -6,7 +6,7 @@ Researchers (in alphabetic order): Péter Király and Jakob Voß
 
 ## Research questions
 
-### How have been the publication dates (([P577](https://www.wikidata.org/wiki/Property:P577)) recorded?
+### How have been the publication dates ([P577](https://www.wikidata.org/wiki/Property:P577)) recorded?
 Date constraints: ISO form + qualifier
 
 ### Are all authors separated?
