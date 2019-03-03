@@ -30,4 +30,29 @@ BibTeX
 }
 ```
 
+Enhancing Nurses' Pain Assessment to Improve Patient Satisfaction<br>
+Schroeder, Diana L.; Hoffman, Leslie A.; Fioravanti, Marie; Medley, Deborah Poskus; Zullo, Thomas G.; Tuite, Patricia K.<br>
+Orthopaedic Nursing: March/April 2016 - Volume 35 - Issue 2 - p 108–117<br>
+doi: 10.1097/NOR.0000000000000226<br>
+Research
+
+Wikidata: `"P304":["108-17; quiz 118-9"]`
+
 https://journals.lww.com/orthopaedicnursing/pages/articleviewer.aspx?year=2016&issue=03000&article=00010&type=abstract
+
+curl -i -H "Accept: application/rdf+xml" http://data.crossref.org/10.1097/NOR.0000000000000226
+```
+    <bibo:pageStart>108</bibo:pageStart>
+    <prism:startingPage>108</prism:startingPage>
+
+    <bibo:pageEnd>117</bibo:pageEnd>
+    <prism:endingPage>117</prism:endingPage>
+```
+
+.enw:
+```
+%P 108-117
+```
+
+.ris: the page numbers are missing
+
