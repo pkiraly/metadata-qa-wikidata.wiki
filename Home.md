@@ -35,3 +35,4 @@ Expected: "a-b" where a <= b
 # Useful links
 
 * Metadata Assessment Zotero group: https://www.zotero.org/groups/488224/metadata_assessment
+* The properties with count and category: https://docs.google.com/spreadsheets/d/1X8KYikJJUgG3mB3QH4b1YwkoneJUPhTqhjym-QPDp8k/edit#gid=612836364
