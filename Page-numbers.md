@@ -1,3 +1,5 @@
+# 1. using article identifier as page number
+
 https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0179574
 
 Citation: Vincent WJB, Harvie EA, Sauer J-D, Huttenlocher A (2017) Neutrophil derived LTB4 induces macrophage aggregation in response to encapsulated Streptococcus iniae infection. PLoS ONE 12(6): e0179574. https://doi.org/10.1371/journal.pone.0179574
@@ -29,6 +31,7 @@ BibTeX
     ...
 }
 ```
+# 2. wikidata contains extra info, which is not available elsewhere
 
 Enhancing Nurses' Pain Assessment to Improve Patient Satisfaction<br>
 Schroeder, Diana L.; Hoffman, Leslie A.; Fioravanti, Marie; Medley, Deborah Poskus; Zullo, Thomas G.; Tuite, Patricia K.<br>
