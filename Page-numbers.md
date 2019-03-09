@@ -1,10 +1,12 @@
 # 1. using article identifier as page number
 
+## example 1
+
 https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0179574
 
 Citation: Vincent WJB, Harvie EA, Sauer J-D, Huttenlocher A (2017) Neutrophil derived LTB4 induces macrophage aggregation in response to encapsulated Streptococcus iniae infection. PLoS ONE 12(6): e0179574. https://doi.org/10.1371/journal.pone.0179574
 
-RIS
+RIS -- bad page number field (SP)
 ```
 ...
 TY  - JOUR
@@ -31,6 +33,29 @@ BibTeX
     ...
 }
 ```
+
+## example 2 [Q21820630](https://www.wikidata.org/wiki/Q21820630)
+
+Hrynaszkiewicz Iain, Norton Melissa L, Vickers Andrew J, Altman Douglas G. Preparing raw clinical data for publication: guidance for journal editors, authors, and peer reviewers BMJ 2010; 340 :c181 
+https://www.bmj.com/content/340/bmj.c181
+(DOI: 10.1136/bmj.c181)
+
+RIS - bad page number:
+```
+...
+SP  - c181
+...
+```
+
+BibTex - no page number, but `elocation-id` field:
+```
+@article {Hrynaszkiewiczc181,
+...
+	elocation-id = {c181},
+...
+}
+```
+
 # 2. wikidata contains extra info, which is not available elsewhere
 
 Enhancing Nurses' Pain Assessment to Improve Patient Satisfaction<br>
