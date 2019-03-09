@@ -64,6 +64,10 @@ DOI - bad page number:
     <j.2:pageEnd>c181</j.2:pageEnd>
 ```
 
+Conclusion: if there is a BibTeX source available, and it doesn't have page number element, but elocation-id, use that. 
+
+JATS defines `<elocation-id>` element as "replaces the start and end page elements just described for electronic-only publications;" (JATS is Journal Archiving and Interchange Tag Library. NISO JATS Version 1.1 (ANSI/NISO Z39.96-2015)  https://jats.nlm.nih.gov/archiving/tag-library/1.1/element/elocation-id.html)
+
 # 2. wikidata contains extra info, which is not available elsewhere
 
 Enhancing Nurses' Pain Assessment to Improve Patient Satisfaction<br>
