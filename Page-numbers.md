@@ -56,6 +56,14 @@ BibTex - no page number, but `elocation-id` field:
 }
 ```
 
+DOI - bad page number:
+```
+    <j.1:startingPage>c181</j.1:startingPage>
+    <j.2:pageStart>c181</j.2:pageStart>
+    <j.1:endingPage>c181</j.1:endingPage>
+    <j.2:pageEnd>c181</j.2:pageEnd>
+```
+
 # 2. wikidata contains extra info, which is not available elsewhere
 
 Enhancing Nurses' Pain Assessment to Improve Patient Satisfaction<br>
