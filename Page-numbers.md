@@ -68,6 +68,8 @@ Conclusion: if there is a BibTeX source available, and it doesn't have page numb
 
 JATS defines `<elocation-id>` element as "replaces the start and end page elements just described for electronic-only publications;" (JATS is Journal Archiving and Interchange Tag Library. NISO JATS Version 1.1 (ANSI/NISO Z39.96-2015)  https://jats.nlm.nih.gov/archiving/tag-library/1.1/element/elocation-id.html)
 
+In this journal (British Medical Journal) some article has a PDF version, (e.g. https://doi.org/10.1136/bmj.d1584) where there are clearly page numbers.
+
 # 2. wikidata contains extra info, which is not available elsewhere
 
 Enhancing Nurses' Pain Assessment to Improve Patient Satisfaction<br>
