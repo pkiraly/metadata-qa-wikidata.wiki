@@ -98,3 +98,10 @@ curl -i -H "Accept: application/rdf+xml" http://data.crossref.org/10.1097/NOR.00
 
 .ris: the page numbers are missing
 
+# 3. Wikidata uses page number field to add comment
+
+Alain Pierret, Valéry Zeitoun, Hubert Forestier: _Irreconcilable differences between stratigraphy and direct dating cast doubts upon the status of Tam Pa Ling fossil._ Proceedings of the National Academy of Sciences Dec 2012, 109 (51) E3523; DOI: 10.1073/pnas.1216774109 
+
+Q28710224) Q1146531 (UNMET_JOURNAL_STANDARD): 
+E3523; author reply E3524–5
+ (doi: http://doi.org/10.1073/PNAS.1216774109)
