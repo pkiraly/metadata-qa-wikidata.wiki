@@ -4,7 +4,7 @@
 
 https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0179574
 
-Citation: Vincent WJB, Harvie EA, Sauer J-D, Huttenlocher A (2017) Neutrophil derived LTB4 induces macrophage aggregation in response to encapsulated Streptococcus iniae infection. PLoS ONE 12(6): e0179574. https://doi.org/10.1371/journal.pone.0179574
+Citation: Vincent WJB, Harvie EA, Sauer J-D, Huttenlocher A (2017) _Neutrophil derived LTB4 induces macrophage aggregation in response to encapsulated Streptococcus iniae infection._ PLoS ONE 12(6): e0179574. https://doi.org/10.1371/journal.pone.0179574
 
 RIS -- bad page number field (SP)
 ```
@@ -36,9 +36,7 @@ BibTeX
 
 ## example 2 [Q21820630](https://www.wikidata.org/wiki/Q21820630)
 
-Hrynaszkiewicz Iain, Norton Melissa L, Vickers Andrew J, Altman Douglas G. Preparing raw clinical data for publication: guidance for journal editors, authors, and peer reviewers BMJ 2010; 340 :c181 
-https://www.bmj.com/content/340/bmj.c181
-(DOI: 10.1136/bmj.c181)
+Hrynaszkiewicz Iain, Norton Melissa L, Vickers Andrew J, Altman Douglas G. _Preparing raw clinical data for publication: guidance for journal editors, authors, and peer reviewers_ BMJ 2010; 340 :c181 https://www.bmj.com/content/340/bmj.c181 (DOI: 10.1136/bmj.c181)
 
 RIS - bad page number:
 ```
@@ -72,11 +70,7 @@ In this journal (British Medical Journal) some article has a PDF version, (e.g. 
 
 # 2. wikidata contains extra info, which is not available elsewhere
 
-Enhancing Nurses' Pain Assessment to Improve Patient Satisfaction<br>
-Schroeder, Diana L.; Hoffman, Leslie A.; Fioravanti, Marie; Medley, Deborah Poskus; Zullo, Thomas G.; Tuite, Patricia K.<br>
-Orthopaedic Nursing: March/April 2016 - Volume 35 - Issue 2 - p 108–117<br>
-doi: 10.1097/NOR.0000000000000226<br>
-Research
+Schroeder, Diana L.; Hoffman, Leslie A.; Fioravanti, Marie; Medley, Deborah Poskus; Zullo, Thomas G.; Tuite, Patricia K. _Enhancing Nurses' Pain Assessment to Improve Patient Satisfaction_ Orthopaedic Nursing: March/April 2016 - Volume 35 - Issue 2 - p 108–117. DOI: 10.1097/NOR.0000000000000226
 
 Wikidata: `"P304":["108-17; quiz 118-9"]`
 
@@ -100,8 +94,13 @@ curl -i -H "Accept: application/rdf+xml" http://data.crossref.org/10.1097/NOR.00
 
 # 3. Wikidata uses page number field to add comment
 
-Alain Pierret, Valéry Zeitoun, Hubert Forestier: _Irreconcilable differences between stratigraphy and direct dating cast doubts upon the status of Tam Pa Ling fossil._ Proceedings of the National Academy of Sciences Dec 2012, 109 (51) E3523; DOI: 10.1073/pnas.1216774109 
+Alain Pierret, Valéry Zeitoun, Hubert Forestier: _Irreconcilable differences between stratigraphy and direct dating cast doubts upon the status of Tam Pa Ling fossil._ Proceedings of the National Academy of Sciences Dec 2012, 109 (51) E3523; DOI: http://doi.org/10.1073/PNAS.1216774109, URL in journal: https://www.pnas.org/content/109/51/E3523, URL in Wikidata: https://www.wikidata.org/wiki/Q28710224
 
-Q28710224) Q1146531 (UNMET_JOURNAL_STANDARD): 
+Wikidata:
+```
 E3523; author reply E3524–5
- (doi: http://doi.org/10.1073/PNAS.1216774109)
+```
+
+E3524–5 is not part of the article. It is a related article, 
+
+Fabrice Demeter, Laura L. Shackelford, Kira E. Westaway, Philippe Duringer, Thongsa Sayavongkhamdy, and Anne-Marie Bacon: _Reply to Pierret et al.: Stratigraphic and dating consistency reinforces the status of Tam Pa Ling fossil_ PNAS December 18, 2012 109 (51) E3524-E3525; https://doi.org/10.1073/pnas.1217629109, URL in journal: https://www.pnas.org/content/109/51/E3524.
