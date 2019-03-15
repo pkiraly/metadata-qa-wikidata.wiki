@@ -107,9 +107,17 @@ Fabrice Demeter, Laura L. Shackelford, Kira E. Westaway, Philippe Duringer, Thon
 
 These two articles are not interlinked with distinct properties. We could suppose, that the occurrence 'author reply' in other article's page number could reveal similar hidden links.
 
-# Who are responsible for metadata published in DOI database
+# Fixing issues - is that possible?
+
+The Swedish National Heritage Board just launched a project called _Wikimedia Commons Data Roundtripping_ (https://outreach.m.wikimedia.org/wiki/GLAM/Newsletter/February_2019/Contents/Special_story). Roundtripping is the name of the workflow in which a cultural heritage institution publish their data in Wikimedia Commons, the users enrich these openly available media (such as adding translations of descriptive texts into other languages, identifying people, names and aliases, locations and subject matter or linking to authority data and using it to retrieve third party contributions from other memory organisations), then institutions ingest these data and update their original database.
+
+Wikidata doesn't seem to be the platform where the data are generated, but rather it is a place where data created elsewhere are imported and maybe enriched. Additionally, the bibliographical data in general seems to have their own data flow: from different sources they are duplicated into different targets, such as DOI database(s), commercial discovery interfaces (Scopus, Web of Science, Google Scholar, Microsoft x (?), Springer Knowledge), institutional repositories, open data platforms (Wikidata, Wikipedia, DBPedia) etc. It is clear, that it would be impossible to fix the data in each platform, and probably the best place to fix them in their origin.
+
+Who are responsible for metadata published in DOI database?
 
 According to eRA's DOI experts Timo Gnadt and Sven Bingert DOI data is updated by the data providers, which are the institutions behind the landing page, thus in our case there are the publishers of the journals.
 
 In one case I wrote a report to Springer Nature regarding to the page numbers for Wilkinson et al, _The FAIR Guiding Principles for scientific data management and stewardship_. Scientific Data volume 3, Article number: 160018 (2016)
 https://www.nature.com/articles/sdata201618, but they did not reacted properly.
+
+This project could provide Wikidata suggestions to fix the data in a format which could be used by bots to update the content. If such a fixing process is implemented, the Wikidata ingestion should be aware of the updated information, to be sure that they are not overwritten by a next ingestion process. Also these corrections should be sent to the publishers.
