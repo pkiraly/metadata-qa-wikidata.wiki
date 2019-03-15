@@ -106,3 +106,10 @@ E3524–5 is not part of the article. It is a related article, which is also ava
 Fabrice Demeter, Laura L. Shackelford, Kira E. Westaway, Philippe Duringer, Thongsa Sayavongkhamdy, and Anne-Marie Bacon: _Reply to Pierret et al.: Stratigraphic and dating consistency reinforces the status of Tam Pa Ling fossil_ PNAS December 18, 2012 109 (51) E3524-E3525; https://doi.org/10.1073/pnas.1217629109, URL in journal: https://www.pnas.org/content/109/51/E3524, URL in Wikidata: https://www.wikidata.org/wiki/Q28710226
 
 These two articles are not interlinked with distinct properties. We could suppose, that the occurrence 'author reply' in other article's page number could reveal similar hidden links.
+
+# Who are responsible for metadata published in DOI database
+
+According to eRA's DOI experts Timo Gnadt and Sven Bingert DOI data is updated by the data providers, which are the institutions behind the landing page, thus in our case there are the publishers of the journals.
+
+In one case I wrote a report to Springer Nature regarding to the page numbers for Wilkinson et al, _The FAIR Guiding Principles for scientific data management and stewardship_. Scientific Data volume 3, Article number: 160018 (2016)
+https://www.nature.com/articles/sdata201618, but they did not reacted properly.
