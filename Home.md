@@ -11,6 +11,11 @@ Date constraints: ISO form + qualifier
 
 ### Are all authors separated?
 
+Author's fields:
+
+* [P2093](https://www.wikidata.org/wiki/Property:P2093) author name string (20 323 764 occurrence)
+* [P50](https://www.wikidata.org/wiki/Property:P50) author (3 243 664 occurrence)
+
 ### Country of origin ([P495](https://www.wikidata.org/wiki/Property:P495)) should have an instance of the following classes:
 * country
 * state
